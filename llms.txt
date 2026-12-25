@@ -4,19 +4,21 @@
 
 Public site: https://xsi-ai.com
 Remote MCP (x402): https://api.xsi-ai.com/mcp
+x402 discovery manifest (803 resources): https://api.xsi-ai.com/.well-known/x402
+Compact API llms.txt: https://api.xsi-ai.com/llms.txt?compact=1
 x402 overview: https://xsi-ai.com/x402
 Full catalogue: https://xsi-ai.com/catalogue
 No-wallet guide: https://xsi-ai.com/agents#no-wallet
 
 ## Rail 1 — x402 API (USDC on Base, quote first via HTTP 402)
 
-- Company Verify FR/EU + Sanctions: https://xsi-ai.com/catalogue/company-verify-fr-eu — $0.006 USD per call (USDC on Base, x402)
-- Invoice-to-Pay Dossier — Invoice Fraud Check (EU): https://xsi-ai.com/catalogue/invoice-to-pay-dossier-eu — $0.090 USD per call (USDC on Base, x402)
-- Product Feed Validator: https://xsi-ai.com/catalogue/product-feed-validator — $0.029 USD per call (USDC on Base, x402)
-- Supplier Payment Screen (EU): https://xsi-ai.com/catalogue/supplier-payment-screen-eu — $0.009 USD per call (USDC on Base, x402)
-- Supplier Payment Preflight: https://xsi-ai.com/catalogue/supplier-payment-preflight — $0.006 USD per call (USDC on Base, x402)
-- Agent Readiness Audit: https://xsi-ai.com/catalogue/agent-readiness-audit — $0.006 USD per call (USDC on Base, x402)
-- UBL/CII E-Invoice Pre-Check: https://xsi-ai.com/catalogue/einvoice-diagnostic — $0.009 USD per call (USDC on Base, x402)
+- Company Verify FR/EU + Sanctions: https://xsi-ai.com/catalogue/company-verify-fr-eu — $0.006 USD per call (USDC on Base, x402) | Quote sheet: https://xsi-hq.github.io/xsi-ai-product-pages/x402/company-verify-fr-eu/
+- Invoice-to-Pay Dossier — Invoice Fraud Check (EU): https://xsi-ai.com/catalogue/invoice-to-pay-dossier-eu — $0.090 USD per call (USDC on Base, x402) | Quote sheet: https://xsi-hq.github.io/xsi-ai-product-pages/x402/invoice-to-pay-dossier-eu/
+- Product Feed Validator: https://xsi-ai.com/catalogue/product-feed-validator — $0.029 USD per call (USDC on Base, x402) | Quote sheet: https://xsi-hq.github.io/xsi-ai-product-pages/x402/product-feed-validator/
+- Supplier Payment Screen (EU): https://xsi-ai.com/catalogue/supplier-payment-screen-eu — $0.009 USD per call (USDC on Base, x402) | Quote sheet: https://xsi-hq.github.io/xsi-ai-product-pages/x402/supplier-payment-screen-eu/
+- Supplier Payment Preflight: https://xsi-ai.com/catalogue/supplier-payment-preflight — $0.006 USD per call (USDC on Base, x402) | Quote sheet: https://xsi-hq.github.io/xsi-ai-product-pages/x402/supplier-payment-preflight/
+- Agent Readiness Audit: https://xsi-ai.com/catalogue/agent-readiness-audit — $0.006 USD per call (USDC on Base, x402) | Quote sheet: https://xsi-hq.github.io/xsi-ai-product-pages/x402/agent-readiness-audit/
+- UBL/CII E-Invoice Pre-Check: https://xsi-ai.com/catalogue/einvoice-diagnostic — $0.009 USD per call (USDC on Base, x402) | Quote sheet: https://xsi-hq.github.io/xsi-ai-product-pages/x402/einvoice-diagnostic/
 
 ## Rail 2 — Paid Apify Actors (pay on Apify with your own Apify account, no Base USDC wallet required)
 

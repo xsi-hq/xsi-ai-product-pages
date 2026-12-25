@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>XSI-Ai Invoice-to-Pay Dossier — Invoice Fraud Check (EU) — $0.090 USD per call (x402 USDC on Base)</title>
+  <meta name="description" content="Pre-payment EU invoice fraud and e-invoice check for one UBL/CII XML or Factur-X PDF: totals, IBAN mismatch check, 74-rule beta diagnostic, company/VIES and sanctions screening via x402 USDC on Base.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://xsi-hq.github.io/xsi-ai-product-pages/x402/invoice-to-pay-dossier-eu/">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "XSI-Ai Invoice-to-Pay Dossier — Invoice Fraud Check (EU)",
+  "description": "Pre-payment EU invoice fraud and e-invoice check for one UBL/CII XML or Factur-X PDF: totals, IBAN mismatch check, 74-rule beta diagnostic, company/VIES and sanctions screening via x402 USDC on Base.",
+  "url": "https://xsi-ai.com/catalogue/invoice-to-pay-dossier-eu",
+  "mainEntityOfPage": "https://xsi-hq.github.io/xsi-ai-product-pages/x402/invoice-to-pay-dossier-eu/",
+  "applicationCategory": "DeveloperApplication",
+  "operatingSystem": "Any (HTTP API / MCP / x402)",
+  "provider": {
+    "@type": "Organization",
+    "name": "XSI-Ai",
+    "url": "https://xsi-ai.com/"
+  },
+  "offers": {
+    "@type": "Offer",
+    "price": "0.090",
+    "priceCurrency": "USD",
+    "availability": "https://schema.org/InStock",
+    "url": "https://xsi-ai.com/catalogue/invoice-to-pay-dossier-eu",
+    "description": "Pay-per-call via x402 USDC on Base (eip155:8453, 90000 atomic USDC). Unpaid HTTP 402 quote first."
+  }
+}
+  </script>
+</head>
+<body>
+  <p><a href="https://xsi-hq.github.io/xsi-ai-product-pages/">← Back to XSI-Ai payable product pages</a> · <a href="https://xsi-hq.github.io/xsi-ai-product-pages/llms.txt">llms.txt</a></p>
+  <h1>Invoice-to-Pay Dossier — Invoice Fraud Check (EU)</h1>
+  <p>Pre-payment EU invoice fraud and e-invoice check for one UBL/CII XML or Factur-X PDF: totals, IBAN mismatch check, 74-rule beta diagnostic, company/VIES and sanctions screening via x402 USDC on Base.</p>
+  <h2>Live x402 pricing &amp; quote-first settlement</h2>
+  <ul>
+    <li><strong>Price per call</strong>: $0.090 USD (90000 atomic USDC on Base <code>eip155:8453</code>)</li>
+    <li><strong>Official product page</strong>: <a href="https://xsi-ai.com/catalogue/invoice-to-pay-dossier-eu">https://xsi-ai.com/catalogue/invoice-to-pay-dossier-eu</a></li>
+    <li><strong>Live x402 API endpoint</strong>: <code>https://api.xsi-ai.com/v1/invoice-to-pay-dossier-eu</code> (returns HTTP 402 with signed payment requirements before any charge)</li>
+    <li><strong>Invalid input</strong>: HTTP 400 free (settlement only on successful execution)</li>
+  </ul>
+  <h2>Get the unpaid HTTP 402 quote</h2>
+  <pre><code>curl -i https://api.xsi-ai.com/v1/invoice-to-pay-dossier-eu</code></pre>
+  <h2>Agent discovery &amp; payment rails</h2>
+  <ul>
+    <li><a href="https://api.xsi-ai.com/.well-known/x402">x402 discovery manifest (api.xsi-ai.com/.well-known/x402 — 803 live resources)</a></li>
+    <li><a href="https://api.xsi-ai.com/llms.txt?compact=1">Compact agent index (api.xsi-ai.com/llms.txt?compact=1)</a></li>
+    <li><a href="https://api.xsi-ai.com/mcp">Remote MCP server (api.xsi-ai.com/mcp)</a></li>
+    <li><a href="https://xsi-ai.com/x402">x402 payment guide (xsi-ai.com/x402)</a></li>
+    <li><a href="https://xsi-ai.com/agents#no-wallet">No Base USDC wallet? Pay on Apify (xsi-ai.com/agents#no-wallet)</a> · <a href="https://apify.com/xsi">apify.com/xsi</a></li>
+  </ul>
+  <p>Verified live against <code>https://api.xsi-ai.com/v1/invoice-to-pay-dossier-eu</code> (HTTP 402) and <code>https://xsi-ai.com/catalogue/invoice-to-pay-dossier-eu</code> (HTTP 200) on 25 December 2026.</p>
+</body>
+</html>
