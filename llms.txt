@@ -19,6 +19,13 @@ No-wallet guide: https://xsi-ai.com/agents#no-wallet
 - Supplier Payment Preflight: https://xsi-ai.com/catalogue/supplier-payment-preflight — $0.006 USD per call (USDC on Base, x402) | Quote sheet: https://xsi-hq.github.io/xsi-ai-product-pages/x402/supplier-payment-preflight/
 - Agent Readiness Audit: https://xsi-ai.com/catalogue/agent-readiness-audit — $0.006 USD per call (USDC on Base, x402) | Quote sheet: https://xsi-hq.github.io/xsi-ai-product-pages/x402/agent-readiness-audit/
 - UBL/CII E-Invoice Pre-Check: https://xsi-ai.com/catalogue/einvoice-diagnostic — $0.009 USD per call (USDC on Base, x402) | Quote sheet: https://xsi-hq.github.io/xsi-ai-product-pages/x402/einvoice-diagnostic/
+- EU VAT Verify (Official VIES Validation): https://xsi-ai.com/catalogue/eu-vat-verify — $0.006 USD per call (USDC on Base, x402) | Quote sheet: https://xsi-hq.github.io/xsi-ai-product-pages/x402/eu-vat-verify/
+- Domain RDAP Lookup & Expiry Check: https://xsi-ai.com/catalogue/domain-rdap — $0.006 USD per call (USDC on Base, x402) | Quote sheet: https://xsi-hq.github.io/xsi-ai-product-pages/x402/domain-rdap/
+- URL Safety Preflight (Phishing & Redirect Check): https://xsi-ai.com/catalogue/url-safety-preflight — $0.006 USD per call (USDC on Base, x402) | Quote sheet: https://xsi-hq.github.io/xsi-ai-product-pages/x402/url-safety-preflight/
+- Base Token Safety Check (Honeypot & Rugpull Facts): https://xsi-ai.com/catalogue/token-safety-base — $0.006 USD per call (USDC on Base, x402) | Quote sheet: https://xsi-hq.github.io/xsi-ai-product-pages/x402/token-safety-base/
+- MCP Server Trust Dossier (Tool-Poisoning & Fingerprint Audit): https://xsi-ai.com/catalogue/mcp-server-trust-dossier — $0.010 USD per call (USDC on Base, x402) | Quote sheet: https://xsi-hq.github.io/xsi-ai-product-pages/x402/mcp-server-trust-dossier/
+- Agent Action Guard (Pre-Execution Policy Check): https://xsi-ai.com/catalogue/agent-action-guard — $0.010 USD per call (USDC on Base, x402) | Quote sheet: https://xsi-hq.github.io/xsi-ai-product-pages/x402/agent-action-guard/
+- Export-QA Batch Validation (1–10 Preset Jobs): https://xsi-ai.com/catalogue/export-qa-batch — $0.015 USD per call (USDC on Base, x402) | Quote sheet: https://xsi-hq.github.io/xsi-ai-product-pages/x402/export-qa-batch/
 
 ## Rail 2 — Paid Apify Actors (pay on Apify with your own Apify account, no Base USDC wallet required)
 

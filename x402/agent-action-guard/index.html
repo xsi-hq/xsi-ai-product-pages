@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>XSI-Ai Agent Action Guard (Pre-Execution Policy Check) — $0.010 USD per call (x402 USDC on Base)</title>
+  <meta name="description" content="Deterministic allow/review/block policy pre-check before an AI agent executes a tool call, payment, send or shell-like action, with named reasons, redacted args, secret-pattern and dangerous-shell detection, paid per call via x402 USDC on Base.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://xsi-hq.github.io/xsi-ai-product-pages/x402/agent-action-guard/">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "XSI-Ai Agent Action Guard (Pre-Execution Policy Check)",
+  "description": "Deterministic allow/review/block policy pre-check before an AI agent executes a tool call, payment, send or shell-like action, with named reasons, redacted args, secret-pattern and dangerous-shell detection, paid per call via x402 USDC on Base.",
+  "url": "https://xsi-ai.com/catalogue/agent-action-guard",
+  "mainEntityOfPage": "https://xsi-hq.github.io/xsi-ai-product-pages/x402/agent-action-guard/",
+  "applicationCategory": "DeveloperApplication",
+  "operatingSystem": "Any (HTTP API / MCP / x402)",
+  "provider": {
+    "@type": "Organization",
+    "name": "XSI-Ai",
+    "url": "https://xsi-ai.com/"
+  },
+  "offers": {
+    "@type": "Offer",
+    "price": "0.010",
+    "priceCurrency": "USD",
+    "availability": "https://schema.org/InStock",
+    "url": "https://xsi-ai.com/catalogue/agent-action-guard",
+    "description": "Pay-per-call via x402 USDC on Base (eip155:8453, 10000 atomic USDC). Unpaid HTTP 402 quote first."
+  }
+}
+  </script>
+</head>
+<body>
+  <p><a href="https://xsi-hq.github.io/xsi-ai-product-pages/">← Back to XSI-Ai payable product pages</a> · <a href="https://xsi-hq.github.io/xsi-ai-product-pages/llms.txt">llms.txt</a></p>
+  <h1>Agent Action Guard (Pre-Execution Policy Check)</h1>
+  <p>Deterministic allow/review/block policy pre-check before an AI agent executes a tool call, payment, send or shell-like action, with named reasons, redacted args, secret-pattern and dangerous-shell detection, paid per call via x402 USDC on Base.</p>
+  <h2>Live x402 pricing &amp; quote-first settlement</h2>
+  <ul>
+    <li><strong>Price per call</strong>: $0.010 USD (10000 atomic USDC on Base <code>eip155:8453</code>)</li>
+    <li><strong>Official product page</strong>: <a href="https://xsi-ai.com/catalogue/agent-action-guard">https://xsi-ai.com/catalogue/agent-action-guard</a></li>
+    <li><strong>Live x402 API endpoint</strong>: <code>POST https://api.xsi-ai.com/v1/agent-action-guard</code> (returns HTTP 402 with signed payment requirements before any charge)</li>
+    <li><strong>Invalid input</strong>: HTTP 400 free with example + inputSchema (settlement only on successful execution)</li>
+  </ul>
+  <h2>Get the unpaid HTTP 402 quote</h2>
+  <pre><code>curl -i -X POST https://api.xsi-ai.com/v1/agent-action-guard -H &quot;Content-Type: application/json&quot; -d '{&quot;action&quot;:{&quot;tool&quot;:&quot;send_email&quot;,&quot;args&quot;:{&quot;to&quot;:&quot;ops@example.com&quot;,&quot;subject&quot;:&quot;Weekly report&quot;},&quot;recipients&quot;:[&quot;ops@example.com&quot;]},&quot;policy&quot;:{&quot;max_amount_usd&quot;:100,&quot;allowed_domains&quot;:[&quot;example.com&quot;],&quot;max_recipients&quot;:20,&quot;approval_required_tools&quot;:[&quot;delete_record&quot;]}}'</code></pre>
+  <h2>Agent discovery &amp; payment rails</h2>
+  <ul>
+    <li><a href="https://api.xsi-ai.com/.well-known/x402">x402 discovery manifest (api.xsi-ai.com/.well-known/x402 — 803 live resources)</a></li>
+    <li><a href="https://api.xsi-ai.com/llms.txt?compact=1">Compact agent index (api.xsi-ai.com/llms.txt?compact=1)</a></li>
+    <li><a href="https://api.xsi-ai.com/mcp">Remote MCP server (api.xsi-ai.com/mcp)</a></li>
+    <li><a href="https://xsi-ai.com/x402">x402 payment guide (xsi-ai.com/x402)</a></li>
+    <li><a href="https://xsi-ai.com/agents#no-wallet">No Base USDC wallet? Pay on Apify (xsi-ai.com/agents#no-wallet)</a> · <a href="https://apify.com/xsi">apify.com/xsi</a></li>
+  </ul>
+  <p>Verified live against <code>POST https://api.xsi-ai.com/v1/agent-action-guard</code> (HTTP 400 free example + HTTP 402 quote) and <code>https://xsi-ai.com/catalogue/agent-action-guard</code> (HTTP 200) on 25 December 2026.</p>
+</body>
+</html>
